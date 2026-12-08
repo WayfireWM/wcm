@@ -1,6 +1,7 @@
 [Desktop Entry]
 Name=Wayfire Config Manager
 Comment=Configure Wayfire Settings
+Comment[ru]=Настройка параметров Wayfire
 Exec=wcm
 Icon=wcm
 Type=Application
