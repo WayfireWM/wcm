@@ -1,4 +1,4 @@
-project('wcm', 'c', 'cpp', version : '0.11.0', default_options : 'cpp_std=c++17')
+project('wcm', 'c', 'cpp', version : '0.12.0', default_options : 'cpp_std=c++17')
 
 fs = import('fs')
 
